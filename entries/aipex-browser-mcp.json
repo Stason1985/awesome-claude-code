@@ -1,0 +1,23 @@
+{
+  "name": "AIPex Browser MCP & Skill",
+  "url": "https://github.com/AIPexStudio/AIPex",
+  "description": "Connect Claude Code directly to your real Chrome tabs via aipex-mcp-bridge and the aipex-browser agent skill for privacy-first browser automation without migrating profiles.",
+  "category": "plugins-mcp",
+  "tags": [
+    "claude-code",
+    "mcp",
+    "browser",
+    "skill",
+    "chrome"
+  ],
+  "github": "https://github.com/AIPexStudio/AIPex",
+  "license": "MIT",
+  "stars": 1295,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "affiliation": true,
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "human",
+  "added_at": "2026-12-29"
+}
