@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/router-for-me/CLIProxyAPI",
   "license": "MIT",
-  "stars": 61075,
+  "stars": 61423,
   "language": "Go",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 61075,
+  "stars_delta_7d": 348,
+  "checked_at": "2026-12-28"
 }

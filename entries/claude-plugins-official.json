@@ -10,11 +10,14 @@
   ],
   "github": "https://github.com/anthropics/claude-plugins-official",
   "license": "Apache-2.0",
-  "stars": 50333,
+  "stars": 50805,
   "language": "Python",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 50333,
+  "stars_delta_7d": 472,
+  "checked_at": "2026-12-28"
 }

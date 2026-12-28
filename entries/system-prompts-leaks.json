@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/asgeirtj/system_prompts_leaks",
   "license": "CC0-1.0",
-  "stars": 74978,
-  "language": "Python",
-  "pushed_at": "2026-12-20",
+  "stars": 75493,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 74978,
+  "stars_delta_7d": 515,
+  "checked_at": "2026-12-28"
 }

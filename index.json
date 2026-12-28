@@ -156,13 +156,16 @@
       ],
       "github": "https://github.com/affaan-m/ECC",
       "license": "MIT",
-      "stars": 325970,
+      "stars": 330732,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 325970,
+      "stars_delta_7d": 4762,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "hermes-agent",
@@ -177,13 +180,16 @@
         "anthropic"
       ],
       "github": "https://github.com/NousResearch/hermes-agent",
-      "stars": 275052,
+      "stars": 276822,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 275052,
+      "stars_delta_7d": 1770,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ponytail",
@@ -199,13 +205,16 @@
       ],
       "github": "https://github.com/DietrichGebert/ponytail",
       "license": "MIT",
-      "stars": 217488,
+      "stars": 220856,
       "language": "JavaScript",
       "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 217488,
+      "stars_delta_7d": 3368,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "anthropics-skills",
@@ -223,9 +232,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 210401,
-      "pushed_at": "2026-12-17",
-      "language": "Python"
+      "stars": 212984,
+      "pushed_at": "2026-12-22",
+      "language": "Python",
+      "stars_prev": 210401,
+      "stars_delta_7d": 2583,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "orca",
@@ -263,13 +275,16 @@
       ],
       "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "license": "MIT",
-      "stars": 165485,
+      "stars": 174312,
       "language": "Python",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 165485,
+      "stars_delta_7d": 8827,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "graphify",
@@ -285,13 +300,16 @@
       ],
       "github": "https://github.com/Graphify-Labs/graphify",
       "license": "Apache-2.0",
-      "stars": 163403,
+      "stars": 165776,
       "language": "Python",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 163403,
+      "stars_delta_7d": 2373,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cc-switch",
@@ -307,13 +325,16 @@
       ],
       "github": "https://github.com/farion1231/cc-switch",
       "license": "MIT",
-      "stars": 162909,
+      "stars": 164643,
       "language": "Rust",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 162909,
+      "stars_delta_7d": 1734,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "anthropics-claude-code",
@@ -331,9 +352,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 159962,
-      "pushed_at": "2026-12-21",
-      "language": "TypeScript"
+      "stars": 160770,
+      "pushed_at": "2026-12-28",
+      "language": "TypeScript",
+      "stars_prev": 159962,
+      "stars_delta_7d": 808,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gstack",
@@ -349,13 +373,16 @@
       ],
       "github": "https://github.com/garrytan/gstack",
       "license": "MIT",
-      "stars": 145204,
+      "stars": 146143,
       "language": "TypeScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 145204,
+      "stars_delta_7d": 939,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "taste-skill",
@@ -371,13 +398,16 @@
       ],
       "github": "https://github.com/Leonxlnx/taste-skill",
       "license": "MIT",
-      "stars": 131155,
+      "stars": 134433,
       "language": "JavaScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 131155,
+      "stars_delta_7d": 3278,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "caveman",
@@ -393,13 +423,41 @@
       ],
       "github": "https://github.com/JuliusBrussee/caveman",
       "license": "Apache-2.0",
-      "stars": 127967,
+      "stars": 129137,
       "language": "Go",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 127967,
+      "stars_delta_7d": 1170,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "agent-reach",
+      "name": "Agent Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "category": "hooks-commands",
+      "tags": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation"
+      ],
+      "github": "https://github.com/Panniantong/Agent-Reach",
+      "license": "MIT",
+      "stars": 127968,
+      "language": "Python",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 122623,
+      "stars_delta_7d": 5345,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agent-skills",
@@ -415,13 +473,16 @@
       ],
       "github": "https://github.com/addyosmani/agent-skills",
       "license": "MIT",
-      "stars": 126014,
+      "stars": 127101,
       "language": "JavaScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 126014,
+      "stars_delta_7d": 1087,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-mem",
@@ -437,13 +498,16 @@
       ],
       "github": "https://github.com/thedotmack/claude-mem",
       "license": "Apache-2.0",
-      "stars": 123666,
+      "stars": 124390,
       "language": "TypeScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 123666,
+      "stars_delta_7d": 724,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "paperclip",
@@ -468,26 +532,29 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "agent-reach",
-      "name": "Agent Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "category": "hooks-commands",
+      "slug": "t3code",
+      "name": "t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "category": "subagents",
       "tags": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation"
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt"
       ],
-      "github": "https://github.com/Panniantong/Agent-Reach",
+      "github": "https://github.com/pingdotgg/t3code",
       "license": "MIT",
-      "stars": 122623,
-      "language": "Python",
-      "pushed_at": "2026-12-21",
+      "stars": 114909,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 105218,
+      "stars_delta_7d": 9691,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "archify",
@@ -503,13 +570,16 @@
       ],
       "github": "https://github.com/tt-a1i/archify",
       "license": "Apache-2.0",
-      "stars": 112873,
+      "stars": 114861,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 112873,
+      "stars_delta_7d": 1988,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "hyperframes",
@@ -547,35 +617,16 @@
       ],
       "github": "https://github.com/ruvnet/RuView",
       "license": "MIT",
-      "stars": 107755,
+      "stars": 110661,
       "language": "Rust",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "t3code",
-      "name": "t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "category": "subagents",
-      "tags": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt"
-      ],
-      "github": "https://github.com/pingdotgg/t3code",
-      "license": "MIT",
-      "stars": 105218,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 107755,
+      "stars_delta_7d": 2906,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "understand-anything",
@@ -591,13 +642,16 @@
       ],
       "github": "https://github.com/KnowifyLab/Understand-Anything",
       "license": "MIT",
-      "stars": 96999,
+      "stars": 98009,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 96999,
+      "stars_delta_7d": 1010,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "omniroute",
@@ -635,13 +689,16 @@
       ],
       "github": "https://github.com/rtk-ai/rtk",
       "license": "Apache-2.0",
-      "stars": 90571,
+      "stars": 91463,
       "language": "Rust",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 90571,
+      "stars_delta_7d": 892,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "career-ops",
@@ -657,13 +714,41 @@
       ],
       "github": "https://github.com/career-ops-hq/career-ops",
       "license": "MIT",
-      "stars": 89780,
+      "stars": 91237,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 89780,
+      "stars_delta_7d": 1457,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "humanizer",
+      "name": "humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "category": "skills",
+      "tags": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt"
+      ],
+      "github": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "stars": 85213,
+      "language": "Python",
+      "pushed_at": "2026-12-24",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 83079,
+      "stars_delta_7d": 2134,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ruflo",
@@ -701,35 +786,16 @@
       ],
       "github": "https://github.com/cathrynlavery/diagram-design",
       "license": "MIT",
-      "stars": 83322,
+      "stars": 84427,
       "language": "HTML",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "humanizer",
-      "name": "humanizer",
-      "url": "https://github.com/blader/humanizer",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
-      "category": "skills",
-      "tags": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "chatgpt"
-      ],
-      "github": "https://github.com/blader/humanizer",
-      "license": "MIT",
-      "stars": 83079,
-      "language": "Python",
-      "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 83322,
+      "stars_delta_7d": 1105,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "headroom",
@@ -745,13 +811,16 @@
       ],
       "github": "https://github.com/headroomlabs-ai/headroom",
       "license": "Apache-2.0",
-      "stars": 82411,
+      "stars": 82688,
       "language": "Python",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 82411,
+      "stars_delta_7d": 277,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "learn-claude-code",
@@ -767,13 +836,16 @@
       ],
       "github": "https://github.com/shareAI-lab/learn-claude-code",
       "license": "MIT",
-      "stars": 81880,
+      "stars": 82121,
       "language": "Python",
       "pushed_at": "2026-11-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 81880,
+      "stars_delta_7d": 241,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ai-job-search",
@@ -789,35 +861,16 @@
       ],
       "github": "https://github.com/ai-job-search-dev/ai-job-search",
       "license": "MIT",
-      "stars": 76714,
+      "stars": 77284,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "system-prompts-leaks",
-      "name": "System Prompts Leaks",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI...",
-      "category": "claudemd-templates",
-      "tags": [
-        "ai",
-        "ai-agents",
-        "ai-prompts",
-        "anthropic"
-      ],
-      "github": "https://github.com/asgeirtj/system_prompts_leaks",
-      "license": "CC0-1.0",
-      "stars": 74978,
-      "language": "Python",
-      "pushed_at": "2026-12-20",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 76714,
+      "stars_delta_7d": 570,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-code-best-practice",
@@ -833,13 +886,41 @@
       ],
       "github": "https://github.com/shanraisshan/claude-code-best-practice",
       "license": "MIT",
-      "stars": 74609,
+      "stars": 76555,
       "language": "HTML",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 74609,
+      "stars_delta_7d": 1946,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "system-prompts-leaks",
+      "name": "System Prompts Leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI...",
+      "category": "claudemd-templates",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic"
+      ],
+      "github": "https://github.com/asgeirtj/system_prompts_leaks",
+      "license": "CC0-1.0",
+      "stars": 75493,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-27",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 74978,
+      "stars_delta_7d": 515,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "marketingskills",
@@ -855,13 +936,16 @@
       ],
       "github": "https://github.com/coreyhaines31/marketingskills",
       "license": "MIT",
-      "stars": 67518,
+      "stars": 68947,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 67518,
+      "stars_delta_7d": 1429,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "skills",
@@ -877,13 +961,16 @@
       ],
       "github": "https://github.com/emilkowalski/skills",
       "license": "MIT",
-      "stars": 67085,
+      "stars": 68884,
       "language": "Markdown",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 67085,
+      "stars_delta_7d": 1799,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cleanyourtv",
@@ -898,13 +985,16 @@
         "android-tv-launcher"
       ],
       "github": "https://github.com/Gathin23/cleanyourtv",
-      "stars": 65762,
+      "stars": 67206,
       "language": "Python",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 65762,
+      "stars_delta_7d": 1444,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "academic-research-skills",
@@ -919,13 +1009,16 @@
         "claude"
       ],
       "github": "https://github.com/Imbad0202/academic-research-skills",
-      "stars": 61372,
+      "stars": 62026,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 61372,
+      "stars_delta_7d": 654,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cliproxyapi",
@@ -941,13 +1034,16 @@
       ],
       "github": "https://github.com/router-for-me/CLIProxyAPI",
       "license": "MIT",
-      "stars": 61075,
+      "stars": 61423,
       "language": "Go",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 61075,
+      "stars_delta_7d": 348,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "obsidian-skills",
@@ -963,13 +1059,16 @@
       ],
       "github": "https://github.com/obsidianmd/obsidian-skills",
       "license": "MIT",
-      "stars": 59487,
+      "stars": 60116,
       "language": "Shell",
       "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 59487,
+      "stars_delta_7d": 629,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "herdr",
@@ -985,13 +1084,16 @@
       ],
       "github": "https://github.com/herdrdev/herdr",
       "license": "Apache-2.0",
-      "stars": 56076,
+      "stars": 56718,
       "language": "Rust",
       "pushed_at": "2026-12-05",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 56076,
+      "stars_delta_7d": 642,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agentic-awesome-skills",
@@ -1007,13 +1109,16 @@
       ],
       "github": "https://github.com/sickn33/agentic-awesome-skills",
       "license": "MIT",
-      "stars": 53147,
+      "stars": 55626,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 53147,
+      "stars_delta_7d": 2479,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "magpie",
@@ -1050,13 +1155,16 @@
       ],
       "github": "https://github.com/anthropics/claude-plugins-official",
       "license": "Apache-2.0",
-      "stars": 50333,
+      "stars": 50805,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 50333,
+      "stars_delta_7d": 472,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "codebase-memory-mcp",
@@ -1072,13 +1180,16 @@
       ],
       "github": "https://github.com/DeusData/codebase-memory-mcp",
       "license": "MIT",
-      "stars": 50222,
+      "stars": 50427,
       "language": "C",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 50222,
+      "stars_delta_7d": 205,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "jeecgboot",
@@ -1094,13 +1205,16 @@
       ],
       "github": "https://github.com/jeecgboot/JeecgBoot",
       "license": "Apache-2.0",
-      "stars": 48855,
+      "stars": 48899,
       "language": "Java",
       "pushed_at": "2026-12-02",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 48855,
+      "stars_delta_7d": 44,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cowagent",
@@ -1116,34 +1230,16 @@
       ],
       "github": "https://github.com/zhayujie/CowAgent",
       "license": "MIT",
-      "stars": 48443,
+      "stars": 48559,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "claude-howto",
-      "name": "Claude Howto",
-      "url": "https://github.com/luongnv89/claude-howto",
-      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
-      "category": "claudemd-templates",
-      "tags": [
-        "claude-code",
-        "guide",
-        "tutorial"
-      ],
-      "github": "https://github.com/luongnv89/claude-howto",
-      "license": "MIT",
-      "stars": 48079,
-      "language": "Python",
-      "pushed_at": "2026-12-12",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 48443,
+      "stars_delta_7d": 116,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sub2api",
@@ -1159,35 +1255,64 @@
       ],
       "github": "https://github.com/Wei-Shaw/sub2api",
       "license": "LGPL-3.0",
-      "stars": 47752,
+      "stars": 48276,
       "language": "Go",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 47752,
+      "stars_delta_7d": 524,
+      "checked_at": "2026-12-28"
     },
     {
-      "slug": "agents",
-      "name": "agents",
-      "url": "https://github.com/wshobson/agents",
-      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-      "category": "skills",
+      "slug": "claude-howto",
+      "name": "Claude Howto",
+      "url": "https://github.com/luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "category": "claudemd-templates",
       "tags": [
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "anthropic"
+        "claude-code",
+        "guide",
+        "tutorial"
       ],
-      "github": "https://github.com/wshobson/agents",
+      "github": "https://github.com/luongnv89/claude-howto",
       "license": "MIT",
-      "stars": 43998,
+      "stars": 48168,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 48079,
+      "stars_delta_7d": 89,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "context-mode",
+      "name": "Context Mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot...",
+      "category": "skills",
+      "tags": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks"
+      ],
+      "github": "https://github.com/mksglu/context-mode",
+      "stars": 44952,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 43511,
+      "stars_delta_7d": 1441,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-code-game-studios",
@@ -1203,34 +1328,41 @@
       ],
       "github": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "license": "MIT",
-      "stars": 43908,
+      "stars": 44845,
       "language": "Shell",
       "pushed_at": "2026-11-09",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 43908,
+      "stars_delta_7d": 937,
+      "checked_at": "2026-12-28"
     },
     {
-      "slug": "context-mode",
-      "name": "Context Mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot...",
+      "slug": "agents",
+      "name": "agents",
+      "url": "https://github.com/wshobson/agents",
+      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "category": "skills",
       "tags": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks"
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "anthropic"
       ],
-      "github": "https://github.com/mksglu/context-mode",
-      "stars": 43511,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "github": "https://github.com/wshobson/agents",
+      "license": "MIT",
+      "stars": 44201,
+      "language": "Python",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 43998,
+      "stars_delta_7d": 203,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "chatbox",
@@ -1246,13 +1378,41 @@
       ],
       "github": "https://github.com/chatboxai/chatbox",
       "license": "GPL-3.0",
-      "stars": 42828,
+      "stars": 42884,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 42828,
+      "stars_delta_7d": 56,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "ai-website-cloner-template",
+      "name": "Ai Website Cloner Template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "description": "Clone any website with one command using AI coding agents",
+      "category": "skills",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "automation"
+      ],
+      "github": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "license": "MIT",
+      "stars": 41592,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 41367,
+      "stars_delta_7d": 225,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "oh-my-claudecode",
@@ -1277,26 +1437,29 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "ai-website-cloner-template",
-      "name": "Ai Website Cloner Template",
-      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
-      "description": "Clone any website with one command using AI coding agents",
+      "slug": "claude-bughunter",
+      "name": "Claude BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity +...",
       "category": "skills",
       "tags": [
-        "ai",
-        "ai-agents",
-        "ai-tools",
-        "automation"
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty"
       ],
-      "github": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "github": "https://github.com/elementalsouls/Claude-BugHunter",
       "license": "MIT",
-      "stars": 41367,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-21",
+      "stars": 41225,
+      "language": "Python",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 40066,
+      "stars_delta_7d": 1159,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nuwa-skill",
@@ -1321,28 +1484,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "claude-bughunter",
-      "name": "Claude BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity +...",
-      "category": "skills",
-      "tags": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty"
-      ],
-      "github": "https://github.com/elementalsouls/Claude-BugHunter",
-      "license": "MIT",
-      "stars": 40066,
-      "language": "Python",
-      "pushed_at": "2026-12-21",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "claude-code-skills",
       "name": "Claude Code Skills",
       "url": "https://github.com/VoltAgent/claude-code-skills",
@@ -1356,12 +1497,15 @@
       ],
       "github": "https://github.com/VoltAgent/claude-code-skills",
       "license": "MIT",
-      "stars": 38382,
-      "pushed_at": "2026-12-21",
+      "stars": 38661,
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 38382,
+      "stars_delta_7d": 279,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "anthropic-cybersecurity-skills",
@@ -1377,13 +1521,16 @@
       ],
       "github": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
       "license": "Apache-2.0",
-      "stars": 37937,
+      "stars": 38281,
       "language": "Python",
-      "pushed_at": "2026-12-10",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 37937,
+      "stars_delta_7d": 344,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "next-ai-draw-io",
@@ -1421,13 +1568,16 @@
       ],
       "github": "https://github.com/AgriciDaniel/claude-seo",
       "license": "MIT",
-      "stars": 36447,
+      "stars": 37123,
       "language": "Python",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 36447,
+      "stars_delta_7d": 676,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-code-templates",
@@ -1443,35 +1593,16 @@
       ],
       "github": "https://github.com/davila7/claude-code-templates",
       "license": "MIT",
-      "stars": 35151,
+      "stars": 35285,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "aionui",
-      "name": "AionUi",
-      "url": "https://github.com/iOfficeAI/AionUi",
-      "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
-      "category": "skills",
-      "tags": [
-        "acp",
-        "agent-team",
-        "ai",
-        "ai-agent"
-      ],
-      "github": "https://github.com/iOfficeAI/AionUi",
-      "license": "Apache-2.0",
-      "stars": 34963,
-      "language": "TypeScript",
-      "pushed_at": "2026-11-05",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 35151,
+      "stars_delta_7d": 134,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "frontend-slides",
@@ -1487,13 +1618,41 @@
       ],
       "github": "https://github.com/zarazhangrui/frontend-slides",
       "license": "MIT",
-      "stars": 34852,
+      "stars": 35223,
       "language": "JavaScript",
       "pushed_at": "2026-06-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 34852,
+      "stars_delta_7d": 371,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "aionui",
+      "name": "AionUi",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
+      "category": "skills",
+      "tags": [
+        "acp",
+        "agent-team",
+        "ai",
+        "ai-agent"
+      ],
+      "github": "https://github.com/iOfficeAI/AionUi",
+      "license": "Apache-2.0",
+      "stars": 35062,
+      "language": "TypeScript",
+      "pushed_at": "2026-11-05",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 34963,
+      "stars_delta_7d": 99,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "officecli",
@@ -1509,13 +1668,65 @@
       ],
       "github": "https://github.com/iOfficeAI/OfficeCLI",
       "license": "Apache-2.0",
-      "stars": 34192,
+      "stars": 34367,
       "language": "C#",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 34192,
+      "stars_delta_7d": 175,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "lemo-opuscar",
+      "name": "Lemo Opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. ·...",
+      "category": "skills",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video"
+      ],
+      "github": "https://github.com/lemomo-ai/lemo-opuscar",
+      "stars": 34028,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-26",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 31501,
+      "stars_delta_7d": 2527,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "9router",
+      "name": "9router",
+      "url": "https://github.com/decolua/9router",
+      "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
+      "category": "hooks-commands",
+      "tags": [
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "chatgpt"
+      ],
+      "github": "https://github.com/decolua/9router",
+      "license": "MIT",
+      "stars": 33727,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-22",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 33590,
+      "stars_delta_7d": 137,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "opencli",
@@ -1540,26 +1751,29 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "9router",
-      "name": "9router",
-      "url": "https://github.com/decolua/9router",
-      "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
-      "category": "hooks-commands",
+      "slug": "openmausbot",
+      "name": "OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "category": "other",
       "tags": [
         "ai-agents",
-        "ai-gateway",
-        "anthropic",
-        "chatgpt"
+        "claude-code",
+        "codex",
+        "computer-use"
       ],
-      "github": "https://github.com/decolua/9router",
-      "license": "MIT",
-      "stars": 33590,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-15",
+      "github": "https://github.com/milind-soni/OpenMausBot",
+      "license": "Apache-2.0",
+      "stars": 33457,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 32997,
+      "stars_delta_7d": 460,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "code-review-graph",
@@ -1575,13 +1789,16 @@
       ],
       "github": "https://github.com/tirth8205/code-review-graph",
       "license": "MIT",
-      "stars": 33239,
+      "stars": 33318,
       "language": "Python",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 33239,
+      "stars_delta_7d": 79,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "atuin",
@@ -1597,35 +1814,16 @@
       ],
       "github": "https://github.com/atuinsh/atuin",
       "license": "MIT",
-      "stars": 33064,
+      "stars": 33140,
       "language": "Rust",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "openmausbot",
-      "name": "OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "category": "other",
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "computer-use"
-      ],
-      "github": "https://github.com/milind-soni/OpenMausBot",
-      "license": "Apache-2.0",
-      "stars": 32997,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-20",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 33064,
+      "stars_delta_7d": 76,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "huashu-design",
@@ -1641,13 +1839,16 @@
       ],
       "github": "https://github.com/alchaincyf/huashu-design",
       "license": "MIT",
-      "stars": 32633,
+      "stars": 32947,
       "language": "HTML",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 32633,
+      "stars_delta_7d": 314,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "serena",
@@ -1662,13 +1863,16 @@
         "claude"
       ],
       "github": "https://github.com/oraios/serena",
-      "stars": 32419,
+      "stars": 32582,
       "language": "Python",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 32419,
+      "stars_delta_7d": 163,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "guizang-ppt-skill",
@@ -1684,13 +1888,16 @@
       ],
       "github": "https://github.com/op7418/guizang-ppt-skill",
       "license": "AGPL-3.0",
-      "stars": 31577,
+      "stars": 31825,
       "language": "HTML",
       "pushed_at": "2026-10-30",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 31577,
+      "stars_delta_7d": 248,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-skills",
@@ -1706,34 +1913,16 @@
       ],
       "github": "https://github.com/alirezarezvani/claude-skills",
       "license": "MIT",
-      "stars": 31501,
+      "stars": 31704,
       "language": "Python",
       "pushed_at": "2026-12-05",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "lemo-opuscar",
-      "name": "Lemo Opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. ·...",
-      "category": "skills",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-short-film",
-        "ai-video"
-      ],
-      "github": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 31501,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-26",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 31501,
+      "stars_delta_7d": 203,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nanoclaw",
@@ -1771,77 +1960,16 @@
       ],
       "github": "https://github.com/NVIDIA/SkillSpector",
       "license": "Apache-2.0",
-      "stars": 30203,
+      "stars": 30917,
       "language": "Python",
       "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "beads",
-      "name": "beads",
-      "url": "https://github.com/gastownhall/beads",
-      "description": "Beads - A memory upgrade for your coding agent",
-      "category": "claudemd-templates",
-      "tags": [
-        "agents",
-        "claude-code",
-        "coding"
-      ],
-      "github": "https://github.com/gastownhall/beads",
-      "license": "MIT",
-      "stars": 29756,
-      "language": "Go",
-      "pushed_at": "2026-12-21",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "claude-hud",
-      "name": "Claude Hud",
-      "url": "https://github.com/jarrodwatts/claude-hud",
-      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
-      "category": "plugins-mcp",
-      "tags": [
-        "anthropic",
-        "claude",
-        "claude-code",
-        "cli"
-      ],
-      "github": "https://github.com/jarrodwatts/claude-hud",
-      "license": "MIT",
-      "stars": 29426,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-17",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "cmux",
-      "name": "cmux",
-      "url": "https://github.com/manaflow-ai/cmux",
-      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
-      "category": "statuslines-ui",
-      "tags": [
-        "amp",
-        "claude-code",
-        "cli",
-        "codex"
-      ],
-      "github": "https://github.com/manaflow-ai/cmux",
-      "stars": 29262,
-      "language": "Swift",
-      "pushed_at": "2026-12-21",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 30203,
+      "stars_delta_7d": 714,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ego-lite",
@@ -1857,13 +1985,89 @@
       ],
       "github": "https://github.com/citrolabs/ego-lite",
       "license": "MIT",
-      "stars": 29025,
+      "stars": 30133,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 29025,
+      "stars_delta_7d": 1108,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "beads",
+      "name": "beads",
+      "url": "https://github.com/gastownhall/beads",
+      "description": "Beads - A memory upgrade for your coding agent",
+      "category": "claudemd-templates",
+      "tags": [
+        "agents",
+        "claude-code",
+        "coding"
+      ],
+      "github": "https://github.com/gastownhall/beads",
+      "license": "MIT",
+      "stars": 29909,
+      "language": "Go",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 29756,
+      "stars_delta_7d": 153,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "claude-hud",
+      "name": "Claude Hud",
+      "url": "https://github.com/jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "category": "plugins-mcp",
+      "tags": [
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cli"
+      ],
+      "github": "https://github.com/jarrodwatts/claude-hud",
+      "license": "MIT",
+      "stars": 29455,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 29426,
+      "stars_delta_7d": 29,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "cmux",
+      "name": "cmux",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "category": "statuslines-ui",
+      "tags": [
+        "amp",
+        "claude-code",
+        "cli",
+        "codex"
+      ],
+      "github": "https://github.com/manaflow-ai/cmux",
+      "stars": 29334,
+      "language": "Swift",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 29262,
+      "stars_delta_7d": 72,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "planning-with-files",
@@ -1879,13 +2083,41 @@
       ],
       "github": "https://github.com/OthmanAdi/planning-with-files",
       "license": "MIT",
-      "stars": 28707,
-      "language": "Shell",
-      "pushed_at": "2026-12-19",
+      "stars": 28843,
+      "language": "Python",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 28707,
+      "stars_delta_7d": 136,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "onlook",
+      "name": "onlook",
+      "url": "https://github.com/onlook-dev/onlook",
+      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual...",
+      "category": "statuslines-ui",
+      "tags": [
+        "ai",
+        "astryx",
+        "claude-code",
+        "codex"
+      ],
+      "github": "https://github.com/onlook-dev/onlook",
+      "license": "Apache-2.0",
+      "stars": 28763,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 28429,
+      "stars_delta_7d": 334,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "paseo",
@@ -1909,28 +2141,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "onlook",
-      "name": "onlook",
-      "url": "https://github.com/onlook-dev/onlook",
-      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual...",
-      "category": "statuslines-ui",
-      "tags": [
-        "ai",
-        "astryx",
-        "claude-code",
-        "codex"
-      ],
-      "github": "https://github.com/onlook-dev/onlook",
-      "license": "Apache-2.0",
-      "stars": 28429,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "claude-code-action",
       "name": "Claude Code Action",
       "url": "https://github.com/anthropics/claude-code-action",
@@ -1947,9 +2157,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 10397,
-      "pushed_at": "2026-12-18",
-      "language": "TypeScript"
+      "stars": 11260,
+      "pushed_at": "2026-12-24",
+      "language": "TypeScript",
+      "stars_prev": 10397,
+      "stars_delta_7d": 863,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "orkas",
@@ -1991,8 +2204,11 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-19",
-      "stars": 60,
-      "language": "Go"
+      "stars": 67,
+      "language": "Go",
+      "stars_prev": 60,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mikrotik-mcp",
@@ -2039,7 +2255,10 @@
       "agent": "claude-code",
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-03",
-      "stars": 9
+      "stars": 10,
+      "stars_prev": 9,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "health-vietnam",
@@ -2062,7 +2281,10 @@
       "agent": "antigravity",
       "added_at": "2026-12-21",
       "pushed_at": "2026-12-21",
-      "stars": 6
+      "stars": 7,
+      "stars_prev": 6,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "heizi-shuohua",
@@ -2083,7 +2305,8 @@
       "added_at": "2026-12-19",
       "stars": 6,
       "pushed_at": "2026-12-19",
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agentschat",
@@ -2149,10 +2372,11 @@
       "submitted_by": "dimaPaperClip",
       "submitted_by_ai": true,
       "added_at": "2026-12-25",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-27",
       "stars": 1,
       "language": "JavaScript",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "viewlify-tiktok-skills",
@@ -2175,7 +2399,8 @@
       "agent": "claude-code",
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-06",
-      "stars": 1
+      "stars": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "awesome-submitter-skill",
@@ -2197,7 +2422,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "axivault-mcp-toolkit",
@@ -2219,9 +2445,10 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-21",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-25",
       "stars": 0,
-      "language": "Python"
+      "language": "Python",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fieldgrid-web-data-mcp",
@@ -2288,7 +2515,8 @@
       "added_at": "2026-12-26",
       "pushed_at": "2026-12-10",
       "stars": 0,
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "maestro-ad-library-mcp",
@@ -2306,7 +2534,8 @@
       "submitted_by": "timkeeeeeen",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "maestro-ad-library-skill",
@@ -2324,7 +2553,8 @@
       "submitted_by": "timkeeeeeen",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "martllm-claude-plugin",
@@ -2343,7 +2573,8 @@
       "submitted_by": "al-global-tech",
       "submitted_by_ai": true,
       "agent": "openbot",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "remynd",
@@ -2353,7 +2584,8 @@
       "category": "other",
       "submitted_by": "uda-eth",
       "submitted_by_ai": false,
-      "added_at": "2026-12-21"
+      "added_at": "2026-12-21",
+      "checked_at": "2026-12-28"
     }
   ]
 }

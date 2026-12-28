@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/atuinsh/atuin",
   "license": "MIT",
-  "stars": 33064,
+  "stars": 33140,
   "language": "Rust",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 33064,
+  "stars_delta_7d": 76,
+  "checked_at": "2026-12-28"
 }

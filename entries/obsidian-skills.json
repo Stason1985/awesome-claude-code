@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/obsidianmd/obsidian-skills",
   "license": "MIT",
-  "stars": 59487,
+  "stars": 60116,
   "language": "Shell",
   "pushed_at": "2026-12-14",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 59487,
+  "stars_delta_7d": 629,
+  "checked_at": "2026-12-28"
 }

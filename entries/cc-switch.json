@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/farion1231/cc-switch",
   "license": "MIT",
-  "stars": 162909,
+  "stars": 164643,
   "language": "Rust",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 162909,
+  "stars_delta_7d": 1734,
+  "checked_at": "2026-12-28"
 }

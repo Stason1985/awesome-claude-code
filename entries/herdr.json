@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/herdrdev/herdr",
   "license": "Apache-2.0",
-  "stars": 56076,
+  "stars": 56718,
   "language": "Rust",
   "pushed_at": "2026-12-05",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 56076,
+  "stars_delta_7d": 642,
+  "checked_at": "2026-12-28"
 }

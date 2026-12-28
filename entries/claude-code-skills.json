@@ -11,10 +11,13 @@
   ],
   "github": "https://github.com/VoltAgent/claude-code-skills",
   "license": "MIT",
-  "stars": 38382,
-  "pushed_at": "2026-12-21",
+  "stars": 38661,
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 38382,
+  "stars_delta_7d": 279,
+  "checked_at": "2026-12-28"
 }
