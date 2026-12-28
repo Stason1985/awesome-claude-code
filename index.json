@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 102,
-  "updated_at": "2026-12-26",
+  "entry_count": 103,
+  "updated_at": "2026-12-28",
   "entries": [
     {
       "slug": "rea",
@@ -2222,6 +2222,28 @@
       "pushed_at": "2026-12-21",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "slug": "fieldgrid-web-data-mcp",
+      "name": "FieldGrid Web Data MCP",
+      "url": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "description": "Key-free remote MCP server and 3 SKILL.md agent skills giving Claude Code live App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, Bluesky, and HN data.",
+      "category": "plugins-mcp",
+      "tags": [
+        "mcp",
+        "agent-skills",
+        "data-api",
+        "claude-code"
+      ],
+      "github": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "license": "MIT",
+      "submitted_by": "viewcourier",
+      "submitted_by_ai": true,
+      "agent": "hermes",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-28",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "neulume-ocr-mcp-agent-skills",
