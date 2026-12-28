@@ -1,0 +1,17 @@
+{
+  "name": "Prompt Compressor",
+  "url": "https://github.com/Stason1985/prompt-compressor",
+  "description": "Compresses verbose prompts into a short task without losing facts, and coaches on prompt structure.",
+  "category": "skills",
+  "tags": [
+    "prompting",
+    "tokens",
+    "mcp",
+    "russian"
+  ],
+  "github": "https://github.com/Stason1985/prompt-compressor",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

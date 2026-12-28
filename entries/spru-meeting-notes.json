@@ -1,0 +1,16 @@
+{
+  "name": "Meeting Notes RU",
+  "url": "https://github.com/Stason1985/meeting-notes",
+  "description": "Turns Russian meeting audio or text into notes, decisions, tasks and risks.",
+  "category": "skills",
+  "tags": [
+    "meetings",
+    "transcription",
+    "russian"
+  ],
+  "github": "https://github.com/Stason1985/meeting-notes",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "SQL Assistant (read-only)",
+  "url": "https://github.com/Stason1985/sql-assistant-spru",
+  "description": "Builds a safe read-only SELECT query from a schema and a plain-language question.",
+  "category": "skills",
+  "tags": [
+    "sql",
+    "database",
+    "read-only"
+  ],
+  "github": "https://github.com/Stason1985/sql-assistant-spru",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
